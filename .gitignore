@@ -1,0 +1,32 @@
+# Dépendances
+node_modules/
+
+# Builds et artefacts
+dist/
+*.tsbuildinfo
+coverage/
+*.zip
+
+# Données locales (base SQLite, secret de session généré) — ne jamais commiter
+data/
+*.db
+*.db-shm
+*.db-wal
+session-secret
+
+# Secrets et configuration locale
+.env
+.env.*
+!.env.example
+
+# Configuration locale des outils (aperçus, éditeurs)
+.claude/
+
+# Journaux et fichiers système
+npm-debug.log*
+*.log
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
+.idea/
