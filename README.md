@@ -1,3 +1,5 @@
+> **Ce dépôt est archivé.** Le projet continue en fork de DisboxApp : **<https://github.com/RTSBlood/web>**
+
 # Disbox (auto-hébergé)
 
 Disbox stocke vos fichiers sur Discord : chaque fichier est découpé en morceaux envoyés dans un salon via un
